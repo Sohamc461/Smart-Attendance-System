@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
   </a>
   <a href="https://github.com/deepinsight/insightface">
-    <img src="https://img.shields.io/badge/InsightFace-Face%20Recognition-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/InsightFace-blue?style=for-the-badge">
   </a>
 </p>
 
