@@ -1,2 +1,52 @@
-# Smart-Attendance-System
-A Python-based Smart Attendance System using Face Recognition.
+# Smart Attendance System Using Face Recognition with Python
+
+## About the Project
+
+The Smart Attendance System is a Python-based desktop application developed to make the attendance process easier and faster using face recognition technology.
+
+The system allows students to register their details and facial data. During attendance, it captures live video through a camera, recognises registered students and automatically records their attendance in an SQLite database.
+
+## Features
+
+- Student registration with name and roll number.
+- Facial image capture and embedding generation.
+- Real-time face detection and recognition.
+- Detection of unknown faces.
+- Automatic attendance recording with date and time.
+- Prevention of duplicate attendance on the same day.
+- View registered students and attendance records.
+- Export attendance reports in CSV format.
+- Dashboard displaying attendance statistics.
+
+## Technologies Used
+
+- Python
+- Tkinter
+- OpenCV
+- InsightFace
+- ONNX Runtime
+- SQLite
+
+## Project Structure
+
+The project is organised into separate Python modules for different functions:
+
+- `main.py` – Main application dashboard.
+- `database.py` – Database operations.
+- `register_student.py` – Student registration.
+- `create_embeddings.py` – Facial embedding generation.
+- `recognize_insightface.py` – Face recognition.
+- `view_attendance.py` – Attendance record display.
+- `view_students.py` – Registered student details.
+- `export_attendance.py` – CSV report generation.
+
+## Requirements
+
+- Windows operating system.
+- Python.
+- A webcam or smartphone camera connected through DroidCam.
+- Required Python libraries and InsightFace model files.
+
+## Note
+
+This repository contains the project source code. Student facial images, facial embeddings, local databases and personal attendance records are excluded to protect privacy.
