@@ -1,4 +1,13 @@
 # Smart Attendance System Using Face Recognition with Python
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=Automated+Attendance+Management;Powered+by+Face+Recognition;Built+with+Python+%26+OpenCV" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/InsightFace-Face%20Recognition-blue?style=for-the-badge">
+</p>
 
 ## About the Project
 
