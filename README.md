@@ -1,4 +1,7 @@
 # Smart Attendance System Using Face Recognition with Python
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=Automated+Attendance+Management;Powered+by+Face+Recognition;Built+with+Python+%26+OpenCV" />
+</p>
 
 ## About the Project
 
