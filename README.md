@@ -1,4 +1,5 @@
-# Smart Attendance System Using Face Recognition with Python
+# Smart Attendance System 
+# Using Face Recognition with Python
 
 
 ## About the Project
